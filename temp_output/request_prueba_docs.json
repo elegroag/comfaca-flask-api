@@ -1,0 +1,35 @@
+{
+  "solicitud_id": "000008-2026-13",
+  "solicitud": {
+    "fecha_radicado": "2026-09-24",
+    "numero_solicitud": "000008-2026-13",
+    "valor_solicitud": "5000000.00",
+    "plazo_meses": 48,
+    "numero_comprobante": "000008-2026-13",
+    "rol_en_solicitud": "solicitante",
+    "categoria": "B",
+    "producto_tipo": "E",
+    "ha_tenido_credito_comfaca": false,
+    "tipo_credito": "13"
+  },
+  "solicitante": {
+    "tipo_documento": "CC",
+    "numero_documento": "1110491951",
+    "nombre_completo": "EDWIN ANDRES LEGRO AGUDELO",
+    "email": "maxedwwin@gmail.com"
+  },
+  "conyuge": [],
+  "codeudor": {
+    "tipo_documento": "",
+    "numero_documento": "",
+    "nombre_completo": "",
+    "email": "",
+    "telefono": ""
+  },
+  "documentos_entregados": [
+    { "documento_requerido_id": "02", "documento_uuid": "3bb1b10d-0b48-4509-92c8-1407fc90820a" },
+    { "documento_requerido_id": "04", "documento_uuid": "02b9e839-151a-4629-ab60-f67536657e66" },
+    { "documento_requerido_id": "05", "documento_uuid": "3c417688-6695-4904-b734-777ab6440eb6" },
+    { "documento_requerido_id": "08", "documento_uuid": "a72357ce-0f3b-4d16-8474-e04ed21279d0" }
+  ]
+}
